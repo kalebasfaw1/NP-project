@@ -1,0 +1,14 @@
+MAX 3-SAT Test Results Summary
+Generated on: Fri Dec 12 00:38:22 EST 2025
+==============================
+
+n5m10.txt: n=5, m=10, runtime=0.052s, satisfied=10/10
+n8m20.txt: n=8, m=20, runtime=0.020s, satisfied=20/20
+n10m25.txt: n=10, m=25, runtime=0.022s, satisfied=25/25
+n12m30.txt: n=12, m=30, runtime=0.037s, satisfied=30/30
+n15m40.txt: n=15, m=40, runtime=0.193s, satisfied=40/40
+n16m80.txt: n=16, m=80, runtime=0.719s, satisfied=78/80
+n18m50.txt: n=18, m=50, runtime=1.76s, satisfied=50/50
+n19m60.txt: n=19, m=60, runtime=4.16s, satisfied=60/60
+n20m55.txt: n=20, m=55, runtime=7.84s, satisfied=55/55
+n22m60.txt: n=22, m=60, runtime=34.36s, satisfied=60/60
